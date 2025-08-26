@@ -1,3 +1,5 @@
+<!--Part 5-->
+<!--Part 7 also-->
 <template>
   <header>
     <h1>🎬 Movie Library - {{ subtitle }}</h1>
